@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ 
+<head>
+
+   <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <title> avix</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link href="style.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+
+ </head>
+
+
+ <body class="bg-white text-dark d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+   <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="imagens/avix.png" alt="Bootstrap" width="144" height="122">
+    </a>
+   
+    <a class="navbar-brand fw-semibold fs-4" href="index.html">
+    </a>
+    <button aria-controls="menu" aria-expanded="false" aria-label="Abrir navegação" class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse" type="button">
+     <span class="navbar-toggler-icon">
+     </span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+     <ul class="navbar-nav ms-auto gap-lg-4 align-items-lg-center">
+       
+        <li class="nav-item">
+       <a class="nav-link text-dark" href="index.html">
+        <strong>Início</strong>
+       </a>
+      </li>
+       <li class="nav-item">
+       <a class="nav-link text-dark" href="carrinho.html">
+        <strong><i class="bi bi-bag-fill"></i></strong> 
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link text-dark" href="login.html">
+        <strong><i class="bi bi-person-fill"></i></strong>
+       </a>
+      </li>
+
+     </ul>
+    </div>
+   </div>
+  </nav>
+  <main class="flex-grow-1">
+   <section class="container py-5">
+    <h1 class="h2 mb-2">
+     Seu carrinho
+    </h1>
+    <p class="text-secondary mb-5">
+     Resumo da compra · 3 produtos
+    </p>
+    <div class="row g-5">
+     <div class="col-lg-8">
+      <div class="border-top">
+       <div class="row g-3 align-items-center py-3 border-bottom">
+        <div class="col-3 col-md-2">
+         <img alt="Mouse Logitech G PRO X3 Superstrike" class="img-fluid" src="imagens/M1.png"/>
+        </div>
+        <div class="col-9 col-md-4">
+         <div class="fw-medium">
+          Mouse Logitech G PRO X3 Superstrike
+         </div>
+         <span class="small text-secondary">
+          Quantidade: 1
+         </span>
+        </div>
+        <div class="col-6 col-md-3 small text-secondary">
+         Unitário: R$ 2.222,00
+        </div>
+        <div class="col-6 col-md-3 text-end fw-semibold">
+         R$ 2.222,00
+        </div>
+       </div>
+       <div class="row g-3 align-items-center py-3 border-bottom">
+        <div class="col-3 col-md-2">
+         <img alt="Teclado Wooting 60HE" class="img-fluid" src="imagens/T1.png"/>
+        </div>
+        <div class="col-9 col-md-4">
+         <div class="fw-medium">
+          Teclado Wooting 60HE
+         </div>
+         <span class="small text-secondary">
+          Quantidade: 1
+         </span>
+        </div>
+        <div class="col-6 col-md-3 small text-secondary">
+         Unitário: R$ 2.111,00
+        </div>
+        <div class="col-6 col-md-3 text-end fw-semibold">
+         R$ 2.111,00
+        </div>
+       </div>
+       <div class="row g-3 align-items-center py-3 border-bottom">
+        <div class="col-3 col-md-2">
+         <img alt="Mousepad Wallhack CR-005" class="img-fluid" src="imagens/P1.png"/>
+        </div>
+        <div class="col-9 col-md-4">
+         <div class="fw-medium">
+          Mousepad Wallhack CR-005
+         </div>
+         <span class="small text-secondary">
+          Quantidade: 1
+         </span>
+        </div>
+        <div class="col-6 col-md-3 small text-secondary">
+         Unitário: R$ 1.990,00
+        </div>
+        <div class="col-6 col-md-3 text-end fw-semibold">
+         R$ 1.990,00
+        </div>
+       </div>
+      </div>
+      <a class="d-inline-block mt-4 link-dark small" href="index.html#produtos">
+       ← Continuar comprando
+      </a>
+     </div>
+     <div class="col-lg-4">
+      <div class="border p-4">
+       <h2 class="h5 mb-4">
+        Resumo do pedido
+       </h2>
+       <label class="form-label small" for="cep">
+        CEP para entrega
+       </label>
+       <div class="input-group mb-2">
+        <input class="form-control rounded-0" id="cep" inputmode="numeric" name="cep" placeholder="00000-000"/>
+        <button aria-controls="freteInfo" aria-expanded="false" class="btn btn-outline-dark rounded-0" data-bs-target="#freteInfo" data-bs-toggle="collapse" type="button">
+         Calcular
+        </button>
+       </div>
+       <div class="collapse" id="freteInfo">
+        <p class="small text-secondary">
+        </p>
+       </div>
+       <hr class="my-4"/>
+       <div class="d-flex justify-content-between mb-2">
+        <span class="text-secondary">
+         Subtotal
+        </span>
+        <span>
+         R$ 6.323,00
+        </span>
+       </div>
+       <div class="d-flex justify-content-between mb-3">
+        <span class="text-secondary">
+         Frete
+        </span>
+        <span>
+         R$ 19,90
+        </span>
+       </div>
+       <div class="d-flex justify-content-between border-top pt-3 fw-semibold fs-5">
+        <span>
+         Total
+        </span>
+        <span>
+         R$ 6.342,90
+        </span>
+       </div>
+       <button class="btn btn-dark rounded-0 w-100 mt-4" data-bs-target="#compraModal" data-bs-toggle="modal" type="button">
+        Finalizar compra
+       </button>
+       <p class="small text-secondary mt-3 mb-0">
+       </p>
+      </div>
+     </div>
+    </div>
+   
+  </section>
+
+
+   <div aria-hidden="true" aria-labelledby="compraTitulo" class="modal fade" id="compraModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+     <div class="modal-content rounded-0">
+      <div class="modal-header">
+       <h2 class="modal-title fs-5" id="compraTitulo">
+         Sua compra foi aprovada!
+       </h2>
+       <button aria-label="Fechar" class="btn-close" data-bs-dismiss="modal" type="button">
+       </button>
+      </div>
+      <div class="modal-body">
+       blablabla 
+      </div>
+      <div class="modal-footer">
+       <button class="btn btn-dark rounded-0" data-bs-dismiss="modal" type="button">
+        <i class="bi bi-arrow-left">  volta</i>
+       </button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </main>
+  
+  
+  <footer class="border-top py-4 mt-auto bg-white">
+   <div class="container d-flex flex-column flex-md-row justify-content-between gap-2 small text-secondary">
+    <span>
+      © Since 2026 
+    </span>
+    <span>
+    </span>
+   </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+
+ </body>
+</html>
+
